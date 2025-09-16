@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Rusu Andra-Andreea">
+    <meta name="keywords" content="Sport, Fitness, Yoga, Energym">
+    <meta name="description"
+        content="Bine ați venit la ENERGYM, locul unde sănătatea fizică și echilibrul mental se întâlnesc. Oferim echipamente moderne de fitness, studiouri de yoga liniștite și antrenori profesioniști pentru a te ajuta să-ți atingi obiectivele.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Energym</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+
+    <style>
+        body {
+            position: relative;
+            background-image: url('poze_tema3/fundal_energym.jpg');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            color: rgb(255, 255, 255);
+        }
+
+        body::before {
+            position: absolute;
+            content: "";
+            width: 100%;
+            height: 100%;
+            background-color: rgba(6, 6, 14, 0.532);
+            z-index: -1;
+        }
+
+        .content {
+            position: relative;
+        }
+
+        nav {
+            background-color: rgb(6, 6, 14);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.456);
+        }
+
+        .container-fluid a {
+            color: rgb(255, 255, 255);
+        }
+
+        .navbar a:hover {
+            color: yellow;
+        }
+
+        .menu {
+            height: 3rem;
+        }
+
+        .logo {
+            height: 3rem;
+
+        }
+
+        .logo:hover {
+            transform: scale(1.2);
+        }
+
+        .energym a {
+            color: yellow;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+
+        h1 {
+            color: yellow;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 300%;
+            margin: 3rem;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 3rem;
+            color: white;
+        }
+
+        h3 {
+            text-align: center;
+            color: rgba(240, 248, 255, 0.689);
+        }
+
+        .card h3 {
+            color: rgba(240, 248, 255, 0.689);
+        }
+
+        .card {
+            background-color: rgba(1, 1, 4, 0.432);
+            color: white;
+            border: 1px solid white;
+        }
+
+        .abonament {
+            background-color: yellow;
+            border: 1px solid rgb(0, 0, 0);
+            color: black;
+        }
+
+        .accordion-button {
+            background-color: aliceblue;
+
+        }
+
+        .accordion-body {
+            background-color: aliceblue;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        a:hover {
+            color: yellow;
+        }
+
+        footer {
+            background-color: rgb(6, 6, 14);
+        }
+
+        footer .logo {
+            height: 5rem;
+        }
+
+        .icon {
+            height: 2rem;
+            margin-right: 1rem;
+        }
+
+        .icon:hover {
+            transform: scale(1.2);
+        }
+
+        .yellow {
+            color: yellow;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="content">
+
+            <header>
+                <nav class="navbar navbar-expand-lg fixed-top">
+                    <div class="container-fluid">
+                        <button class="navbar-toggler border border-white" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#NavbarEnergym" aria-controls="NavbarEnergym" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <img class="menu" src="poze_tema3/menu_bar.png"
+                                alt="ilustrație simplă, cu contur galben, a unei haltere, element sugestiv pentru o sală de fitness">
+                        </button>
+                        <div class="d-flex align-items-center energym">
+                            <a class="navbar-brand" href="index.html"><img class="logo" src="poze_tema3/gym_logo.png"
+                                    alt="ilustrație simplă, cu contur galben, a unei haltere, element sugestiv pentru o sală de fitness"></a>
+                            <a href="#Energym">Energym</a>
+                        </div>
+
+                        <div class="collapse navbar-collapse" id="NavbarEnergym">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Desprenoi">Despre noi</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Servicii">Servicii</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Beneficii">Beneficii</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#Contact">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+
+                <div id="carouselSaladeFitnesssiYoga" class="carousel slide carousel-fade">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselSaladeFitnesssiYoga" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselSaladeFitnesssiYoga" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselSaladeFitnesssiYoga" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#carouselSaladeFitnesssiYoga" data-bs-slide-to="3"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselSaladeFitnesssiYoga" data-bs-slide-to="4"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselSaladeFitnesssiYoga" data-bs-slide-to="5"
+                            aria-label="Slide 2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="poze_tema3/sanatate.jpg" class="d-block w-100"
+                                alt="Persoană care ține un bol cu salată într-o mână, iar cu cealaltă își măsoară silueta.">
+                            <div class="carousel-caption d-none d-md-block">
+                                <p>Energym te încurajează să îți prioritizezi sănătatea</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="poze_tema3/class1.jpg" class="d-block w-100"
+                                alt="Un grup de femei îmbrăcate în echipament de sală care stau jos și zâmbesc.">
+                            <div class="carousel-caption d-none d-md-block">
+                                <p>Alătură-te comunității noastre</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="poze_tema3/class2.jpg" class="d-block w-100"
+                                alt="Trei femei îmbrăcate în echipament sportiv care stau jos și râd într-o sală de fitness.">
+                            <div class="carousel-caption d-none d-md-block">
+                                <p>Vei avea parte de o atmosferă plăcută</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="poze_tema3/yoga_afara.jpg" class="d-block w-100"
+                                alt="Trei persoane care exersează împreună poziții de yoga, afară, într-un spațiu public.">
+                            <div class="carousel-caption d-none d-md-block">
+                                <p>Energym îți asigură sprijin din partea experților</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="poze_tema3/crystal.jpg" class="d-block w-100"
+                                alt="O statuie micuță, budistă, înconjurată de cristale albe, într-un cadru plin de lumină.">
+                            <div class="carousel-caption d-none d-md-block">
+                                <p>Găsește echilibrul perfect între fitness și bunăstarea spirituală</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="poze_tema3/class3.jpg" class="d-block w-100"
+                                alt="Un grup de tinere care participă la o sesiune de yoga într-o sală special amenajată.">
+                            <div class="carousel-caption d-none d-md-block">
+                                <p>Descoperă armonia dintre corp și minte</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselSaladeFitnesssiYoga"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselSaladeFitnesssiYoga"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </header>
+
+            <h1 id="Energym" class="text-center text-md-center text-lg-center">Energym</h1>
+
+            <h2 id="Desprenoi">Despre noi</h2>
+
+            <div class="container text-center ps-5 pe-5">
+                <p>
+                    La Energym, ne dedicăm să transformăm fiecare antrenament într-o experiență plăcută și
+                    motivațională,
+                    oferindu-ți suportul necesar pentru a-ți atinge obiectivele de fitness și bunăstare. Indiferent dacă
+                    ești
+                    începător sau un adevărat pasionat de fitness și yoga, vei găsi la noi un mediu prietenos,
+                    echipamente
+                    moderne și o varietate de clase adaptate nevoilor tale.</p>
+
+                <p>
+                    Nu lăsa pe mâine ce poți începe astăzi. Vino să
+                    descoperi atmosfera pozitivă și să devii parte din comunitatea noastră activă și susținătoare. Te
+                    așteptăm
+                    cu brațele deschise! Pentru orice întrebare sau informație suplimentară, nu ezita să ne contactezi.
+                </p>
+            </div>
+
+            <h2 id="Servicii">Servicii</h2>
+
+            <h3 class="m-5">Sala de fitness</h3>
+
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                    <div class="col">
+                        <div class="card">
+                            <img src="poze_tema3/echipament_sala.jpg" class="card-img-top"
+                                alt="Saală de fitness modernă, dotată cu echipamente noi și frumos iluminată.">
+                            <div class="card-body">
+                                <h4 class="card-title">Echipamente moderne</h4>
+                                <p class="card-text">La <span class="bold">Energym</span>, punem la dispoziția membrilor
+                                    noștri
+                                    echipamente de ultimă
+                                    generație. Acestea sunt proiectate
+                                    pentru a
+                                    oferi performanțe optime și siguranță maximă. Fie că este vorba de aparate de cardio
+                                    avansate,
+                                    benzi de
+                                    alergare cu multiple funcții sau echipamente de forță și rezistență de calitate
+                                    superioară,
+                                    fiecare
+                                    detaliu a fost ales cu grijă pentru a asigura eficiența și confortul în timpul
+                                    antrenamentului.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card">
+                            <img src="poze_tema3/antrenor_sala.jpg" class="card-img-top"
+                                alt="Bărbat antrenat și puternic care face exerciții cu gantere.">
+                            <div class="card-body">
+                                <h4 class="card-title">Antrenori personali</h4>
+                                <p class="card-text">La <span class="bold">Energym</span>, antrenorii noștri personali
+                                    sunt
+                                    inima și
+                                    sufletul experienței tale
+                                    de fitness. Fiecare
+                                    antrenor aduce cu sine o vastă expertiză și o pasiune contagioasă pentru sănătate și
+                                    fitness,
+                                    fiind
+                                    dedicat să te ajute să îți atingi obiectivele. Cu certificări recunoscute la nivel
+                                    internațional
+                                    și o
+                                    abordare personalizată, antrenorii noștri îți oferă suport constant, motivație și
+                                    sfaturi
+                                    adaptate
+                                    nevoilor tale individuale.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card">
+                            <img src="poze_tema3/vestiar_sala.jpg" class="card-img-top"
+                                alt="Două tinere îmbrăcate în echipament sportiv care stau jos într-un spațiu cu vestiare.">
+                            <div class="card-body">
+                                <h4 class="card-title">Spații de vestiare și dușuri</h4>
+                                <p class="card-text">La <span class="bold">Energym</span>, ne asigurăm că fiecare aspect
+                                    al
+                                    experienței tale este confortabil
+                                    și convenabil, inclusiv
+                                    spațiile noastre de dușuri. După un antrenament intens, te poți bucura de dușurile
+                                    noastre
+                                    moderne,
+                                    curate și bine echipate, care oferă tot ce ai nevoie pentru a te revigora și relaxa.
+                                    De
+                                    asemenea,
+                                    vestiarele noastre sunt amenajate cu dulapuri
+                                    securizate, astfel încât să îți poți lăsa în siguranță lucrurile personale în timp
+                                    ce te
+                                    bucuri
+                                    de
+                                    facilitățile noastre.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <h3 class="m-5">Sala de yoga</h3>
+
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                    <div class="col">
+                        <div class="card">
+                            <img src="poze_tema3/covoras_yoga.jpeg" class="card-img-top"
+                                alt="o persoană care așează pe podea un covoraș verde special pentru yoga.">
+                            <div class="card-body">
+                                <h4 class="card-title">Accesorii de Yoga</h4>
+                                <p class="card-text">La <span class="bold">Energym</span>, accesoriile noastre de yoga
+                                    sunt
+                                    atent
+                                    selecționate pentru a oferi
+                                    confort și eficiență în
+                                    timpul practicii tale. De la saltele de yoga premium, care oferă aderență excelentă
+                                    și
+                                    amortizare, până
+                                    la blocuri de yoga din materiale ecologice, fiecare detaliu este gândit pentru a
+                                    îmbunătăți
+                                    posturile și
+                                    a preveni accidentările. Astfel, accesoriile noastre contribuie la o experiență de
+                                    yoga
+                                    holistică și plăcută.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card">
+                            <img src="poze_tema3/meditatie.jpg" class="card-img-top"
+                                alt="Un grup de femei care meditează într-un spațiu special amenajat.">
+                            <div class="card-body">
+                                <h4 class="card-title">Meditație și Mindfulness</h4>
+                                <p class="card-text">La <span class="bold">Energym</span>, meditația și mindfulness sunt
+                                    practici
+                                    esențiale care te ajută să
+                                    atingi o stare de echilibru
+                                    mental și emoțional. În spațiile noastre liniștite și plăcute, poți participa la
+                                    sesiuni
+                                    ghidate
+                                    de
+                                    meditație care te vor ajuta să îți calmezi mintea, să reduci stresul și să îți
+                                    îmbunătățești
+                                    concentrarea. În plus, folosim tehnici de
+                                    mindfulness care îți permit să te conectezi mai profund cu prezentul.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card">
+                            <img src="poze_tema3/pozitie_yoga.jpg" class="card-img-top"
+                                alt="Două persoane care exersează poziții de yoga într-un spațiu frumos iluminat.">
+                            <div class="card-body">
+                                <h4 class="card-title">Zonă de relaxare</h4>
+                                <p class="card-text">La <span class="bold">Energym</span>, am creat o zonă de relaxare
+                                    și
+                                    socializare special amenajată pentru
+                                    a oferi membrilor noștri
+                                    un mediu perfect de deconectare și interacțiune. Această zonă, decorată cu bun gust
+                                    și
+                                    echipată
+                                    cu
+                                    mobilier confortabil, este locul ideal pentru a te relaxa după antrenament. De
+                                    asemenea,
+                                    zona de
+                                    socializare este gândită pentru a încuraja conexiunile
+                                    între membrii comunității <span class="bold">Energym</span>.</p>
+                            </div>
+                
+
+                </div>
+            </div>
+
+            <h3 class="m-5">Program zilnic</h3>
+
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body">
+                                <h4 class="card-title">Luni, Miercuri și Vineri:</h4>
+                                <ul class="card-text">
+                                    <li><span class="yellow">07:00 - 08:00</span>: Yoga pentru Începători</li>
+                                    <li><span class="yellow">12:00 - 13:00</span>: Pilates</li>
+                                    <li><span class="yellow">18:00 - 19:00</span>: Antrenament Funcțional</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body">
+                                <h4 class="card-title">Marți și Joi:</h4>
+                                <ul class="card-text">
+                                    <li><span class="yellow">08:00 - 09:00</span>: HIIT</li>
+                                    <li><span class="yellow">12:00 - 13:00</span>: Cardio și Forță</li>
+                                    <li><span class="yellow">19:00 - 20:00</span>: Yoga Vinyasa</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body">
+                                <h4 class="card-title">Sâmbătă și Duminică</h4>
+                                <ul class="card-text">
+                                    <li><span class="yellow">10:00 - 11:00</span>: Yoga Yin</li>
+                                    <li><span class="yellow">11:00 - 12:00</span>: Zumba</li>
+                                    <li><span class="yellow">12:00 - 13:00</span>: Relaxare și Meditație</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <h3 class="m-5">Abonamente</h3>
+
+            <div class="container text-center">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                    <div class="col">
+                        <div class="card abonament">
+                            <div class="card-body">
+                                <h4 class="card-title">Abonament de familie</h4>
+                                <span class="badge text-bg-dark">New</span>
+                                <ul class="card-text list-unstyled">
+                                    <li>Valabil pentru două persoane</li>
+                                    <li>Acces nelimitat la sala de fitness și la clasele de yoga</li>
+                                    <li>Preț: 250 RON/lună</li>
+                                </ul>
+                                <a href="#Contact" class="btn btn-dark">Rezervă-ți locul</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card abonament">
+                            <div class="card-body">
+                                <h4 class="card-title">Abonament Studenți</h4>
+                                <span class="badge text-bg-dark">New</span>
+                                <ul class="card-text list-unstyled">
+                                    <li>Acces nelimitat la sala de fitness</li>
+                                    <li>Acces la toate clasele de yoga</li>
+                                    <li>Preț: 100 RON/lună (cu prezentarea carnetului de student)</li>
+                                </ul>
+                                <a href="#Contact" class="btn btn-dark">Rezervă-ți locul</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card abonament">
+                            <div class="card-body">
+                                <h4 class="card-title">Abonament lunar</h4>
+                                <ul class="card-text list-unstyled">
+                                    <li>Acces nelimitat la sala de fitness</li>
+                                    <li>Acces la clasele de yoga de bază</li>
+                                    <li>Include sesiuni de nutriție și servicii de masaj</li>
+                                    <li>Preț: 150 RON/lună</li>
+                                </ul>
+                                <a href="#Contact" class="btn btn-dark">Rezervă-ți locul</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card abonament">
+                            <div class="card-body">
+                                <h4 class="card-title">Abonament anual</h4>
+                                <span class="badge text-bg-dark">New</span>
+                                <ul class="card-text list-unstyled">
+                                    <li>Acces nelimitat la sala de fitness și la clasele de yoga</li>
+                                    <li>Sesiuni de nutriție și servicii de masaj</li>
+                                    <li>Preț: 1200 RON/an</li>
+                                </ul>
+
+                                <a href="#Contact" class="btn btn-dark">Rezervă-ți locul</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <h2 id="Beneficii">Beneficii</h2>
+
+            <div class="container">
+
+                <div class="row g-4">
+                    <div class="col col-lg-6 col-md-6 col-12">
+
+                        <div class="card">
+                            <img src="poze_tema3/antrenament2.jpg" class="card-img-top"
+                                alt="Două gantere albastre așezate pe o suprafață albă, și alte câteva echipamente pentru sală în fundal.">
+                            <div class="card-body">
+                                <h3 class="card-title">Fitness</h3>
+
+                                <p>Fitnessul reprezintă un ansamblu de activități fizice menite să îmbunătățească
+                                    sănătatea
+                                    și
+                                    condiția fizică generală.</p>
+
+                                <div class="accordion accordion-flush" id="accordionFitnessBeneficii">
+
+                                    <div class="accordion-item">
+                                        <h4 class="accordion-header">
+                                            <button class="accordion-button collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#fitnessbeneficii1"
+                                                aria-expanded="false" aria-controls="fitnessbeneficii1">
+                                                Beneficii fizice
+                                            </button>
+                                        </h4>
+                                        <div id="fitnessbeneficii1" class="accordion-collapse collapse"
+                                            data-bs-parent="#accordionFitnessBeneficii">
+                                            <div class="accordion-body">
+                                                <p>Practicarea regulată a exercițiilor fizice ajută la îmbunătățirea
+                                                    condiției
+                                                    cardiovasculare, creșterea forței musculare și flexibilității,
+                                                    precum și
+                                                    la
+                                                    menținerea unei greutăți corporale sănătoase.</p>
+                                                <p>De asemenea, fitnessul contribuie
+                                                    la reducerea riscului de boli cronice, cum ar fi diabetul,
+                                                    hipertensiunea și
+                                                    bolile de inimă.</p>
+                                                <p>În plus, fitnessul
+                                                    promovează un stil de viață activ și sănătos, oferind oportunități
+                                                    de
+                                                    socializare și dezvoltare personală.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item">
+                                        <h4 class="accordion-header">
+                                            <button class="accordion-button collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#fitnessbeneficii2"
+                                                aria-expanded="false" aria-controls="fitnessbeneficii2">
+                                                Beneficii mentale
+                                            </button>
+                                        </h4>
+                                        <div id="fitnessbeneficii2" class="accordion-collapse collapse"
+                                            data-bs-parent="#accordionFitnessBeneficii">
+                                            <div class="accordion-body">
+                                                <p>Practicarea regulată a exercițiilor fizice ajută la reducerea
+                                                    stresului
+                                                    și
+                                                    anxietății, eliberând endorfine, cunoscute și sub numele de "hormoni
+                                                    ai
+                                                    fericirii". Aceste substanțe chimice naturale îmbunătățesc starea de
+                                                    spirit
+                                                    și
+                                                    creează o senzație de bine.</p>
+                                                <p>Exercițiile fizice regulate contribuie la creșterea încrederii în
+                                                    sine și
+                                                    a
+                                                    stimei de sine, pe măsură ce îți atingi obiectivele de fitness și
+                                                    observi
+                                                    îmbunătățiri în performanța fizică.</p>
+                                                <p>În plus, fitnessul poate stimula funcțiile
+                                                    cognitive, îmbunătățind memoria și capacitatea de concentrare.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col col-lg-6 col-md-6 col-12">
+                        <div class="card">
+                            <img src="poze_tema3/sport_plaja.jpg" class="card-img-top"
+                                alt="O persoană care face yoga pe plajă, i se văd doar picioarele care sunt în sus">
+                            <div class="card-body">
+
+                                <h3 class="card-title">Yoga</h3>
+
+                                <p>Yoga este o practică străveche care combină exercițiile fizice și
+                                    meditația pentru a îmbunătăți sănătatea fizică și mentală.</p>
+
+                                <div class="accordion accordion-flush" id="accordionYogaBeneficii">
+                                    <div class="accordion-item">
+                                        <h4 class="accordion-header">
+                                            <button class="accordion-button collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#yogabeneficii1"
+                                                aria-expanded="false" aria-controls="yogabeneficii1">
+                                                Beneficii fizice
+                                            </button>
+                                        </h4>
+
+                                        <div id="yogabeneficii1" class="accordion-collapse collapse"
+                                            data-bs-parent="#accordionYogaBeneficii">
+                                            <div class="accordion-body">
+                                                <p>Practicarea regulată a
+                                                    yoga ajută la creșterea flexibilității și mobilității
+                                                    articulațiilor,
+                                                    reducând
+                                                    riscul de accidentări și îmbunătățind postura.</p>
+                                                <p>Exercițiile de yoga stimulează
+                                                    circulația sângelui și îmbunătățesc
+                                                    funcționarea sistemului cardiovascular, ajutând la menținerea unei
+                                                    inimi
+                                                    sănătoase.</p>
+                                                <p>De asemenea, poate să reducă tensiunea arterială și
+                                                    să îmbunătățească funcția respiratorie prin tehnici de respirație
+                                                    controlată. În
+                                                    plus, yoga ajută la detoxifierea organismului prin stimularea
+                                                    sistemului
+                                                    limfatic și îmbunătățirea digestiei.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item">
+                                        <h4 class="accordion-header">
+                                            <button class="accordion-button collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#yogabeneficii2"
+                                                aria-expanded="false" aria-controls="yogabeneficii2">
+                                                Beneficii mentale
+                                            </button>
+                                        </h4>
+                                        <div id="yogabeneficii2" class="accordion-collapse collapse"
+                                            data-bs-parent="#accordionYogaBeneficii">
+                                            <div class="accordion-body">
+                                                <p>Practicarea regulată
+                                                    a yoga ajută la reducerea stresului și anxietății prin tehnici de
+                                                    respirație
+                                                    și
+                                                    meditație, care induc o stare de relaxare profundă.</p>
+                                                <p>De asemenea, yoga
+                                                    îmbunătățește concentrarea și claritatea mentală, ajutându-te să te
+                                                    conectezi
+                                                    mai bine cu tine însuți și să îți gestionezi mai eficient emoțiile.
+                                                    Practicarea
+                                                    yoga poate crește stima de sine și încrederea în sine, pe măsură ce
+                                                    îți
+                                                    dezvolți
+                                                    abilitățile și observi progresul personal.</p>
+                                                <p>În plus, yoga promovează un sentiment
+                                                    de echilibru și armonie interioară, contribuind la o stare generală
+                                                    de
+                                                    bine
+                                                    și
+                                                    la o perspectivă pozitivă asupra vieții.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <h2 id="Contact">Contact</h2>
+
+            <div class="container text-center mb-5 ps-5 pe-5">
+                <p>
+                    La Energym, ne dedicăm să transformăm fiecare antrenament într-o experiență plăcută și
+                    motivațională,
+                    oferindu-ți suportul necesar pentru a-ți atinge obiectivele de fitness și bunăstare. Indiferent dacă
+                    ești
+                    începător sau un adevărat pasionat de fitness și yoga, vei găsi la noi un mediu prietenos,
+                    echipamente
+                    moderne și o varietate de clase adaptate nevoilor tale.
+                </p>
+                <p>
+                    Nu lăsa pe mâine ce poți începe astăzi. Vino să
+                    descoperi atmosfera pozitivă și să devii parte din comunitatea noastră activă și susținătoare. Te
+                    așteptăm
+                    cu brațele deschise! Pentru orice întrebare sau informație suplimentară, nu ezita să ne contactezi.
+                </p>
+            </div>
+
+            <div class="container text-center mb-5">
+                <div class="row row-cols-1 row-cols-md-2 g-4">
+                    <div class="col">
+                        <div class="card yellow">
+                            <p>Telefon/Whatsapp: <a href="tel:+40751535678">+40751535678</a></p>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card yellow">
+                            <p>Instagram: <a
+                                    href="https://www.instagram.com/energymhealth.hub?igsh=NW9zdzgzaml2dnR0&utm_source=qr"
+                                    class="hover-link2" target="_blank">@energymhealth.hub</a>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card yellow">
+                            <p>Facebook: <a href="https://www.facebook.com/energymhealth.hub" target="_blank">Energym
+                                    Health
+                                    Hub</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card yellow">
+                            <p>E-mail: <a href="mailto:contact04@energymcenter.ro">contact04@energymcenter.ro</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container text-center">
+                <p>Adresă: Strada Mehedinți 82, Cluj-Napoca, Cluj, 400685</p>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d21864.608080739716!2d23.55559661466298!3d46.76339819999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47490e812a655145%3A0xb4f43afb2eff96d0!2sMama%20Manu!5e0!3m2!1sro!2sro!4v1732752398261!5m2!1sro!2sro"
+                    width="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <footer class="py-5">
+
+                <div class="container yellow">
+                    <div class="row row-cols-1 row-cols-md-3 g-4 align-items-center">
+                        <div class="col">
+                            <p>Contactează-ne/Urmărește-ne</p>
+                            <div class="d-flex">
+                                <img class="icon" src="poze_tema3/telephone_icon.png"
+                                    alt="Reprezentare vizuală a unui receptor de telefon cu contur galben">
+                                <p>Telefon/Whatsapp: <a href="tel:+40751535678">+40751535678</a></p>
+                            </div>
+
+                            <div class="d-flex">
+                                <img class="icon" src="poze_tema3/email_icon.png"
+                                    alt="Plic stilizat care sugerează deschiderea unei scrisori, variantă la logo-ului pentru E-mail">
+                                <p>E-mail: <a href="mailto:contact04@energymcenter.ro">contact04@energymcenter.ro</a>
+                                </p>
+                            </div>
+
+                            <div class="d-flex">
+                                <img class="icon" src="poze_tema3/facebook_icon.png"
+                                    alt="Un pătrat cu colțurile rotunjite în interiorul căruia se află litera f, reinterpretare a logo-ului Facebook">
+                                <p>Facebook: <a href="https://www.facebook.com/energymhealth.hub"
+                                        target="_blank">Energym Health
+                                        Hub</a></p>
+                            </div>
+
+                            <div class="d-flex">
+                                <img class="icon" src="poze_tema3/instagram_icon.png"
+                                    alt="O cameră de fotografiat pătrată, cu colțurile rotunjite, reinterpretare a logo-ului de la Instagram">
+                                <p>Instagram: <a
+                                        href="https://www.instagram.com/energymhealth.hub?igsh=NW9zdzgzaml2dnR0&utm_source=qr"
+                                        class="hover-link2" target="_blank">@energymhealth.hub</a></p>
+                            </div>
+                        </div>
+
+                        <div class="col text-center"><a href="index.html"><img class="logo"
+                                    src="poze_tema3/gym_logo.png"
+                                    alt="ilustrație simplă, cu contur galben, a unei haltere, element sugestiv pentru o sală de fitness"></a>
+                        </div>
+
+                        <div class="col text-end">
+                            <p>Energym este locul ideal pentru a-ți atinge obiectivele de fitness și yoga într-un mediu
+                                prietenos și motivant.</p>
+                            <p><a href="https://stayfit.ro/regulament-intern-de-functionare/" target="_blank">Regulament
+                                    intern
+                                    de funcționare</a></p>
+                            <p><a href="https://stayfit.ro/politica-de-confidentialitate/" target="_blank">Politică de
+                                    confidențialitate</a>
+                            <p><a href="https://stayfit.ro/termeni-si-conditii/" target="_blank">Termeni și condiții</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container text-center">
+                    <p class="opacity-50 mt-5">©Copyright Energym 2024 Toate drepturile rezervate</p>
+                </div>
+
+            </footer>
+        
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
